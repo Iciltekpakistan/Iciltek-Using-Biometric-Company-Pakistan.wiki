@@ -1,0 +1,1 @@
+ICIL Tek provides Biometric attendance and access control system in Pakistan. 100% quality [RFID reader](http://www.iciltek.com), biometric attendance system and fingerprint reader in Pakistan. Call us now at 0300-2124380 to automate & secure your set up.
