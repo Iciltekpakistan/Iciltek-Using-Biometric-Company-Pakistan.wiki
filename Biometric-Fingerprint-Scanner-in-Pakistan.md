@@ -1,0 +1,1 @@
+Buy Biometric Attendance Devices, **[Fingerprint Identity Machine](http://www.iciltek.com)** & RFID reader and scanner at low prices in Pakistan at ICIL TEK. We maintain Pakistan’s largest credit information database and world’s largest database of 100 million companies from over 200 countries.
