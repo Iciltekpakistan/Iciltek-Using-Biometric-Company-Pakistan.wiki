@@ -1,0 +1,1 @@
+ICIL Tek is the leading, next-generation Technology Company offers biometric [fingerprint scanner](http://www.iciltek.com) & RFID tag reader devices in Pakistan. We maintain Pakistan’s largest credit information database and world’s largest database of 100 million companies from over 200 countries.
