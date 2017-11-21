@@ -1,0 +1,1 @@
+ICIL Tek is the leading, next-generation Technology Company in Pakistan. We deal in Biometric attendance system, campus management system, RFID reader & scanner, **[ITDR biometric solutions](http://www.iciltek.com)**, biometric devices & HR management solutions in Pakistan. Call us for more information at 0300-2124380.
