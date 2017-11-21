@@ -1,0 +1,1 @@
+ICIL Tek aims at providing advanced biometric solutions & [**RFID reader & scanner system**](http://www.iciltek.com) in Pakistan. We understand today's business requirements and we offer 5 business activities technology solution and system integration, business continuity & I.T.D.R, biometric solutions, RFID Scanner Pakistan and security surveillance solutions.
